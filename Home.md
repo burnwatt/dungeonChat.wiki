@@ -15,3 +15,6 @@ Live Project: [Unavailable](unavailable "not yet available")
 
 + [Work Breakdown](https://github.com/burnwatt/dungeonChat/wiki/Work-Breakdown "Work Breakdown")
 
+### Alternative Ideas
+1. aADevs - 'Rovr/Fiverr' clone for App Academy grads
+1. TrapAcademy - 'aA Online' clone for aspiring rappers
