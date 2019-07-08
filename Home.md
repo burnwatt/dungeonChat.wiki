@@ -13,9 +13,6 @@ Live Project: [Unavailable](unavailable "not yet available")
 
 + [Technology and Technical Challenges](https://github.com/burnwatt/dungeonChat/wiki/Technologies-and-Technical-Challenges "Technology and Technical Challenges")
 
-+ [User Review Plan](https://github.com/burnwatt/dungeonChat/wiki/User-Review-Plan
- "User Review Plan")
-
 + [Work Breakdown](https://github.com/burnwatt/dungeonChat/wiki/Work-Breakdown "Work Breakdown")
 
 ### Alternative Ideas
