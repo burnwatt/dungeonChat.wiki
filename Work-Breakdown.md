@@ -1,13 +1,14 @@
 # Work Breakdown
 
-## July 8
-* Develop Project Proposal (all)
+## July 8 (**all**)
+* Develop Project Proposal
 * Determine initial schema/routes
 * Project Setup
    * MongoDB
    * Nodes
    * Webpack
 * Backend User Auth
+* Determine individual tasks for coming days
 
 ## July 9
 * Setup Redux Backend
