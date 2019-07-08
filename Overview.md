@@ -7,4 +7,4 @@ Maybe you're interested in starting an exciting but lengthy campaign with friend
 
 Enter DungeonChat, an online gaming platform that allows you to create and play your very own campaigns asynchronously, whenever and wherever you want, all online.
 
-DungeonChat gives DM's the ability to create their own unique campaigns/stories while charecters can join and play along via a shared chat/channel.  Functionality is built into the chat to roll dice and make decisions about the campaign direction, express character exposition, and even chat with spectators viewing the game.
+DungeonChat gives DM's the ability to create their own unique campaigns/stories while characters can join and play along via a shared chat/channel.  Functionality is built into the chat to roll dice and make decisions about the campaign direction, express character exposition, and even chat with spectators viewing the game.
