@@ -1,3 +1,3 @@
-# MVP List
+# Functionality and MVP
 
 ## User Authentication
