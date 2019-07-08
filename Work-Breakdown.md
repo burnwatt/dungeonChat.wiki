@@ -4,7 +4,7 @@
 * Develop Project Proposal
 * Determine initial schema/routes
 * Project Setup
-   * MongoDB
+   * MongoDB (**Steven**)
    * Nodes
    * Webpack
 * Backend User Auth
