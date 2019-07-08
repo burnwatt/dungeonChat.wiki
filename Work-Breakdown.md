@@ -2,11 +2,11 @@
 
 ## July 8
 * Develop Project Proposal (all)
+* Determine initial schema/routes
 * Project Setup
    * MongoDB
    * Nodes
    * Webpack
-* Determine initial schema
 * Backend User Auth
 
 ## July 9
